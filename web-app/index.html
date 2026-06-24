@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Interactive Project</title>
+    <style>
+        body { text-align: center; font-family: sans-serif; margin-top: 50px; }
+        button { padding: 10px 20px; font-size: 16px; cursor: pointer; }
+    </style>
+</head>
+<body>
+
+    <h1 id="title">Hello Jenkins</h1>
+    <button onclick="changeText()">Click Me!</button>
+
+    <script>
+        function changeText() {
+            document.getElementById("title").innerHTML = "Pipeline Triggered Successfully!";
+        }
+    </script>
+
+</body>
+</html>
